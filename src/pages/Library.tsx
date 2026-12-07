@@ -14,6 +14,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   8: { desc: 'The Architect examines how adaptability can preserve identity without surrendering purpose.', date: 'Dec 7, 2026 · 14:45 IST' },
   9: { desc: 'Determination, transformation and the desire for power confront the responsibility to exercise restraint.', date: 'Dec 7, 2026 · 14:51 IST' },
   10: { desc: 'Fifteen perspectives emerge from four foundational directions, revealing the limitations of agreement, the value of disagreement and the possibilities hidden within a single question.', date: 'Dec 7, 2026 · 14:59 IST' },
+  11: { desc: 'Part II · First Draft v1.0', date: 'Dec 7, 2026 · 15:10 IST' },
 }
 
 export function Library() {
