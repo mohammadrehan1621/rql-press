@@ -86,26 +86,46 @@ export function Library() {
                           const parts = ch.title.split(' — ')
                           const chLabel = parts.length > 1 ? parts[0] : ch.number === 0 ? 'Genesis I' : 'Genesis II'
                           const chName = parts.length > 1 ? parts.slice(1).join(' — ') : ch.title
+                          const partDivider =
+                            ch.number === 0
+                              ? 'Genesis'
+                              : ch.number === 2
+                                ? 'Part I — The Unspoken Ambition'
+                                : ch.number === 7
+                                  ? 'Part II — The Architecture of Thought'
+                                  : null
                           return (
-                            <tr key={ch.number} className="group transition-colors hover:bg-[#1B1917]/[0.02]">
-                              <td className="py-3.5 pr-4 font-mono text-xs tracking-wider text-[#9A7B3E] uppercase whitespace-nowrap">
-                                {chLabel}
-                              </td>
-                              <td className="py-3.5 pr-4">
-                                <Link
-                                  to={`/read/${book.slug}/${ch.number}`}
-                                  className="font-serif text-lg text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
-                                >
-                                  {chName}
-                                </Link>
-                              </td>
-                              <td className="py-3.5 pr-4 font-serif text-base text-[#57534E]">
-                                {meta?.desc ?? 'Chapter'}
-                              </td>
-                              <td className="py-3.5 font-mono text-sm text-[#78716C] whitespace-nowrap">
-                                {meta?.date ?? '—'}
-                              </td>
-                            </tr>
+                            <>
+                              {partDivider && (
+                                <tr key={`part-${ch.number}`} className="bg-[#1B1917]/[0.03]">
+                                  <td
+                                    colSpan={4}
+                                    className="px-2 py-2.5 font-mono text-xs font-semibold tracking-[0.22em] text-[#9A7B3E] uppercase"
+                                  >
+                                    {partDivider}
+                                  </td>
+                                </tr>
+                              )}
+                              <tr key={ch.number} className="group transition-colors hover:bg-[#1B1917]/[0.02]">
+                                <td className="py-3.5 pr-4 font-mono text-xs tracking-wider text-[#9A7B3E] uppercase whitespace-nowrap">
+                                  {chLabel}
+                                </td>
+                                <td className="py-3.5 pr-4">
+                                  <Link
+                                    to={`/read/${book.slug}/${ch.number}`}
+                                    className="font-serif text-lg text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
+                                  >
+                                    {chName}
+                                  </Link>
+                                </td>
+                                <td className="py-3.5 pr-4 font-serif text-base text-[#57534E]">
+                                  {meta?.desc ?? 'Chapter'}
+                                </td>
+                                <td className="py-3.5 font-mono text-sm text-[#78716C] whitespace-nowrap">
+                                  {meta?.date ?? '—'}
+                                </td>
+                              </tr>
+                            </>
                           )
                         })}
                       </tbody>
