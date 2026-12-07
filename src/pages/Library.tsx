@@ -82,7 +82,7 @@ export function Library() {
                         {[...book.chapters].sort((a, b) => a.number - b.number).map((ch) => {
                           const meta = CHAPTER_META[ch.number]
                           const parts = ch.title.split(' — ')
-                          const chLabel = parts.length > 1 ? parts[0] : 'Front Matter'
+                          const chLabel = parts.length > 1 ? parts[0] : 'Prelude'
                           const chName = parts.length > 1 ? parts.slice(1).join(' — ') : ch.title
                           return (
                             <tr key={ch.number} className="group transition-colors hover:bg-[#1B1917]/[0.02]">
