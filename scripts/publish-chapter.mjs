@@ -23,7 +23,7 @@ const draftLine = lines.find(l => /^First Draft/i.test(l)) || 'First Draft v1.0'
 const descIdx = lines.findIndex(l => /^Description for RQL Press/i.test(l));
 const customDesc = descIdx !== -1 && lines[descIdx + 1] ? lines[descIdx + 1] : null;
 
-const skip = new Set(['THE FUSE', titleLine, draftLine]);
+const skip = new Set(['THE FUSE', 'Its beginning is an identity, not a boundary.', 'FIRST DRAFT · EDITION I', titleLine, draftLine]);
 const paras = lines.filter((l, i) => !skip.has(l) && (descIdx === -1 || (i !== descIdx && i !== descIdx + 1)));
 
 const booksPath = 'src/data/books.ts';
