@@ -96,7 +96,9 @@ export function Library() {
                                 ? 'Part I — The Unspoken Ambition'
                                 : ch.number === 7
                                   ? 'Part II — The Architecture of Thought'
-                                  : null
+                                  : ch.number === 15
+                                    ? 'Part III — The Architecture of Creation'
+                                    : null
                           return (
                             <>
                               {partDivider && (
