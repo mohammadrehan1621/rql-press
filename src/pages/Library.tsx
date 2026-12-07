@@ -72,6 +72,7 @@ export function Library() {
                     <table className="w-full border-collapse text-left">
                       <thead>
                         <tr className="border-b border-[#1B1917]/10 font-mono text-xs tracking-wider text-[#78716C] uppercase">
+                          <th className="py-2.5 pr-4 font-normal whitespace-nowrap">Chapter</th>
                           <th className="py-2.5 pr-4 font-normal">Name</th>
                           <th className="py-2.5 pr-4 font-normal">Description</th>
                           <th className="py-2.5 font-normal whitespace-nowrap">Date &amp; Time</th>
@@ -80,14 +81,20 @@ export function Library() {
                       <tbody className="divide-y divide-[#1B1917]/5">
                         {[...book.chapters].sort((a, b) => a.number - b.number).map((ch) => {
                           const meta = CHAPTER_META[ch.number]
+                          const parts = ch.title.split(' — ')
+                          const chLabel = parts.length > 1 ? parts[0] : 'Front Matter'
+                          const chName = parts.length > 1 ? parts.slice(1).join(' — ') : ch.title
                           return (
                             <tr key={ch.number} className="group transition-colors hover:bg-[#1B1917]/[0.02]">
-                              <td className="py-3 pr-4">
+                              <td className="py-3.5 pr-4 font-mono text-xs tracking-wider text-[#9A7B3E] uppercase whitespace-nowrap">
+                                {chLabel}
+                              </td>
+                              <td className="py-3.5 pr-4">
                                 <Link
                                   to={`/read/${book.slug}/${ch.number}`}
                                   className="font-serif text-lg text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
                                 >
-                                  {ch.title}
+                                  {chName}
                                 </Link>
                               </td>
                               <td className="py-3.5 pr-4 font-serif text-base text-[#57534E]">
