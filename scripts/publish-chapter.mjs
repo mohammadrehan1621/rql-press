@@ -20,8 +20,11 @@ const partLine = lines.find(l => /^Part\s+[IVXLC]+\s+—/i.test(l)) || 'Part II'
 const partShort = partLine.split('—')[0].trim();
 const draftLine = lines.find(l => /^First Draft/i.test(l)) || 'First Draft v1.0';
 
+const descIdx = lines.findIndex(l => /^Description for RQL Press/i.test(l));
+const customDesc = descIdx !== -1 && lines[descIdx + 1] ? lines[descIdx + 1] : null;
+
 const skip = new Set(['THE FUSE', titleLine, draftLine]);
-const paras = lines.filter(l => !skip.has(l));
+const paras = lines.filter((l, i) => !skip.has(l) && (descIdx === -1 || (i !== descIdx && i !== descIdx + 1)));
 
 const booksPath = 'src/data/books.ts';
 let books = fs.readFileSync(booksPath, 'utf8');
@@ -53,7 +56,8 @@ let lib = fs.readFileSync(libPath, 'utf8');
 const now = new Date();
 const dateStr = now.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 const timeStr = now.toTimeString().slice(0, 5) + ' IST';
-const metaLine = `  ${nextNum}: { desc: '${esc(partShort)} · ${esc(draftLine)}', date: '${dateStr} · ${timeStr}' },`;
+const descText = customDesc || `${partShort} · ${draftLine}`;
+const metaLine = `  ${nextNum}: { desc: '${esc(descText)}', date: '${dateStr} · ${timeStr}' },`;
 lib = lib.replace(/(\n\s*\d+:\s*\{[^\n]+\},\n\})/, (m, g1) => g1.replace(/\n\}$/, `\n${metaLine}\n}`));
 fs.writeFileSync(libPath, lib, 'utf8');
 
