@@ -13,6 +13,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   7: { desc: 'Construction, verification and recovery evolve into a continuous cycle of learning and transformation.', date: 'Dec 7, 2026 · 14:42 IST' },
   8: { desc: 'The Architect examines how adaptability can preserve identity without surrendering purpose.', date: 'Dec 7, 2026 · 14:45 IST' },
   9: { desc: 'Determination, transformation and the desire for power confront the responsibility to exercise restraint.', date: 'Dec 7, 2026 · 14:51 IST' },
+  10: { desc: 'Part II · First Draft v1.0', date: 'Dec 7, 2026 · 14:59 IST' },
 }
 
 export function Library() {
