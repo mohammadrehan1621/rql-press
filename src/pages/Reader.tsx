@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ArrowLeft, ArrowRight, Minus, Plus } from 'lucide-react'
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Minus, Plus } from 'lucide-react'
 import { BOOKS } from '../data/books'
 import { saveReadingProgress } from '../utils/history'
 
@@ -82,6 +82,48 @@ export function Reader() {
         >
           <Plus className="h-3.5 w-3.5" />
         </button>
+        <div className="hidden h-[1px] w-6 bg-current/15 sm:my-1 sm:block" />
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="rounded-full p-1.5 text-zinc-500 hover:text-[#9A7B3E]"
+          aria-label="Scroll to top"
+          title="Go Up"
+        >
+          <ArrowUp className="h-3.5 w-3.5" />
+        </button>
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' })}
+          className="rounded-full p-1.5 text-zinc-500 hover:text-[#9A7B3E]"
+          aria-label="Scroll to bottom"
+          title="Go Down"
+        >
+          <ArrowDown className="h-3.5 w-3.5" />
+        </button>
+        {(prevChapter || nextChapter) && (
+          <div className="hidden h-[1px] w-6 bg-current/15 sm:my-1 sm:block" />
+        )}
+        {prevChapter && (
+          <Link
+            to={`/read/${book.slug}/${prevChapter.number}`}
+            className="rounded-full p-1.5 text-zinc-500 hover:text-[#9A7B3E]"
+            aria-label="Previous chapter"
+            title={`Previous: ${prevChapter.title}`}
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+          </Link>
+        )}
+        {nextChapter && (
+          <Link
+            to={`/read/${book.slug}/${nextChapter.number}`}
+            className="rounded-full p-1.5 text-zinc-500 hover:text-[#9A7B3E]"
+            aria-label="Next chapter"
+            title={`Next: ${nextChapter.title}`}
+          >
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        )}
       </div>
 
       {/* Book Page (Wide Paper + 66-72ch Optimal Measure) */}
