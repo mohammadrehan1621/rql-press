@@ -8,7 +8,7 @@ export function History() {
 
   return (
     <div className="min-h-screen bg-[#F7F3EA] px-6 py-14 text-[#1B1917]">
-      <div className="mx-auto max-w-3xl">
+      <div className="mx-auto max-w-7xl">
         <div className="flex items-end justify-between border-b border-[#1B1917]/10 pb-6">
           <div>
             <p className="font-mono text-xs tracking-[0.25em] text-[#9A7B3E] uppercase">
