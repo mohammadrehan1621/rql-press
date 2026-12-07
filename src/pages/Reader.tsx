@@ -42,7 +42,7 @@ export function Reader() {
       <div className="px-4 py-10 sm:px-6">
       {/* Floating Reader Controls (Right-Center on Desktop, Bottom-Center on Mobile) */}
       <div
-        className={`fixed bottom-6 left-1/2 z-40 flex -translate-x-1/2 items-center gap-1.5 rounded-full border px-3 py-2 text-xs shadow-lg backdrop-blur-md transition-all duration-300 sm:top-1/2 sm:right-4 sm:bottom-auto sm:left-auto sm:translate-x-0 sm:-translate-y-1/2 sm:flex-col sm:gap-2 sm:px-2 sm:py-3 ${
+        className={`fixed right-3 bottom-3 left-3 z-40 flex flex-wrap items-center justify-center gap-1 rounded-xl border px-2 py-2 text-xs shadow-lg backdrop-blur-md transition-all duration-300 sm:top-1/2 sm:right-4 sm:bottom-auto sm:left-auto sm:-translate-y-1/2 sm:flex-col sm:gap-2 sm:rounded-full sm:px-2 sm:py-3 ${
           'opacity-100'
         } ${
           theme === 'night'
