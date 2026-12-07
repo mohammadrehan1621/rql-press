@@ -3452,7 +3452,6 @@ export const BOOKS: Book[] = [
         number: 12,
         title: 'Chapter XI — The Three Hundred Voices',
         paragraphs: [
-          'Its beginning is an identity, not a boundary.',
           'Part II — The Architecture of Thought',
           'When one mind learns to question itself, what happens when it builds three hundred others capable of questioning it?',
           'The notebook remained open.',
