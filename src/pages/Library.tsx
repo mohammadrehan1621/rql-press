@@ -45,7 +45,7 @@ export function Library() {
                     Chapter Index
                   </p>
                   <div className="mt-2 flex flex-col gap-1.5">
-                    {book.chapters.map((ch) => (
+                    {[...book.chapters].sort((a, b) => a.number - b.number).map((ch) => (
                       <Link
                         key={ch.number}
                         to={`/read/${book.slug}/${ch.number}`}
