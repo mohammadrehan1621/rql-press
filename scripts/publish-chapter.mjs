@@ -7,7 +7,10 @@ if (!fs.existsSync(draftPath)) {
   process.exit(1);
 }
 
-const raw = fs.readFileSync(draftPath, 'utf8');
+const raw = fs
+  .readFileSync(draftPath, 'utf8')
+  .replace(/<\/?USER_REQUEST>/g, '')
+  .replace(/<ADDITIONAL_METADATA>[\s\S]*?<\/ADDITIONAL_METADATA>/g, '');
 const lines = raw.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
 
 const titleLine = lines.find(l => /^Chapter\s+[IVXLC]+\s+—/i.test(l));
