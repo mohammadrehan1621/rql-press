@@ -1,32 +1,36 @@
-# React + TypeScript + Vite
+# RQL Press
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Independent digital publishing platform for **The Fuse** and philosophical works by **Mohammad Rehan**.
 
-Currently, two official plugins are available:
+> *"Its beginning is an identity, not a boundary."*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+RQL Press is a literary-grade web reader designed for long-form philosophical and technical writing, featuring:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Cover & Front Matter** — Book Cover, Author's Note, and Founding Statement
+- **Chapter Reader** — Distraction-free reading experience with **Paper**, **Sepia**, and **Night** modes, adjustable typography, and a floating chapter rail
+- **Library & History** — Structured catalog and platform history
+- **Responsive Design** — Optimized for desktop, tablet, and mobile reading
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS
+- **Hosting & Data:** Cloudflare Pages, D1 (`schema.sql`), R2
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Local Development
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Production Build
+
+```bash
+npm run build
+```
+
+---
+
+**RQL Press** · [press.rehanquantlab.com](https://press.rehanquantlab.com)
