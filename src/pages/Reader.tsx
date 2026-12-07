@@ -152,7 +152,7 @@ export function Reader() {
 
           <div className="mt-12 space-y-4 font-serif leading-[1.8] sm:text-justify" style={{ fontSize: `${fontSize}px` }}>
             {current.paragraphs.map((p, i) => {
-              const isSectionHead = /^(Part |I+ — |End of Chapter)/.test(p)
+              const isSectionHead = /^(Part |I+[\s.—]|End of Chapter|End of Part|END OF PART)/i.test(p)
               const isFirstBody = i === 1 && current.number === 1
               return (
                 <p
