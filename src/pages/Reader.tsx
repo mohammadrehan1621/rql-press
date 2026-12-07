@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Minus, Plus } from 'lucide-react'
 import { BOOKS } from '../data/books'
@@ -19,6 +19,19 @@ export function Reader() {
   const current = book.chapters.find((c) => c.number === chNum) ?? book.chapters[0]
   const [theme, setTheme] = useState<PaperTheme>('paper')
   const [fontSize, setFontSize] = useState(19)
+  const [hideMobileControls, setHideMobileControls] = useState(false)
+  const lastY = useRef(0)
+
+  useEffect(() => {
+    const onScroll = () => {
+      const y = window.scrollY
+      if (y > lastY.current && y > 80) setHideMobileControls(true)
+      else if (y < lastY.current || y <= 80) setHideMobileControls(false)
+      lastY.current = y
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   const prevChapter = book.chapters.find((c) => c.number === current.number - 1)
   const nextChapter = book.chapters.find((c) => c.number === current.number + 1)
@@ -42,8 +55,8 @@ export function Reader() {
       <div className="px-4 py-10 sm:px-6">
       {/* Floating Reader Controls (Right-Center on Desktop, Bottom-Center on Mobile) */}
       <div
-        className={`fixed right-3 bottom-3 left-3 z-40 flex flex-wrap items-center justify-center gap-1 rounded-xl border px-2 py-2 text-xs shadow-lg backdrop-blur-md transition-all duration-300 sm:top-1/2 sm:right-4 sm:bottom-auto sm:left-auto sm:-translate-y-1/2 sm:flex-col sm:gap-2 sm:rounded-full sm:px-2 sm:py-3 ${
-          'opacity-100'
+        className={`fixed top-16 right-3 left-3 z-40 flex flex-wrap items-center justify-center gap-1 rounded-xl border px-2 py-2 text-xs shadow-lg backdrop-blur-md transition-all duration-300 sm:top-1/2 sm:right-4 sm:bottom-auto sm:left-auto sm:-translate-y-1/2 sm:flex-col sm:gap-2 sm:rounded-full sm:px-2 sm:py-3 sm:opacity-100 sm:pointer-events-auto ${
+          hideMobileControls ? '-translate-y-24 opacity-0 pointer-events-none sm:translate-y-0' : 'translate-y-0 opacity-100'
         } ${
           theme === 'night'
             ? 'border-white/15 bg-[#121214]/90 sm:bg-[#121214]/40'
