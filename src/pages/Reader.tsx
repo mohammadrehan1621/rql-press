@@ -152,20 +152,32 @@ export function Reader() {
 
           <div className="mt-12 space-y-4 font-serif leading-[1.8] sm:text-justify" style={{ fontSize: `${fontSize}px` }}>
             {current.paragraphs.map((p, i) => {
-              const isSectionHead = /^(Part |I+[\s.—]|End of Chapter|End of Part|END OF PART)/i.test(p)
-              const isFirstBody = i === 1 && current.number === 1
+              const isSectionHead = /^(Part |Night |Session |I+[\s.—]|End of Chapter|End of Part|END OF PART)/i.test(p)
+              const dialogueMatch = !isSectionHead ? p.match(/^([A-Z][A-Z0-9 _-]{1,24}):\s+([\s\S]+)$/) : null
+              const isFirstBody = i === 1 && current.number === 1 && !dialogueMatch
               return (
                 <p
                   key={i}
                   className={
                     isSectionHead
                       ? 'pt-6 pb-2 text-center font-mono text-xs tracking-[0.2em] text-[#9A7B3E] uppercase'
-                      : isFirstBody
-                        ? 'sm:first-letter:float-left sm:first-letter:mr-1 sm:first-letter:font-serif sm:first-letter:text-5xl sm:first-letter:leading-[0.85] sm:first-letter:font-semibold sm:first-letter:text-[#9A7B3E]'
-                        : ''
+                      : dialogueMatch
+                        ? 'pl-0 sm:pl-1'
+                        : isFirstBody
+                          ? 'sm:first-letter:float-left sm:first-letter:mr-1 sm:first-letter:font-serif sm:first-letter:text-5xl sm:first-letter:leading-[0.85] sm:first-letter:font-semibold sm:first-letter:text-[#9A7B3E]'
+                          : ''
                   }
                 >
-                  {p}
+                  {dialogueMatch ? (
+                    <>
+                      <span className="mr-2.5 font-mono text-xs font-semibold tracking-[0.18em] text-[#9A7B3E] uppercase">
+                        {dialogueMatch[1]}:
+                      </span>
+                      <span>{dialogueMatch[2]}</span>
+                    </>
+                  ) : (
+                    p
+                  )}
                 </p>
               )
             })}

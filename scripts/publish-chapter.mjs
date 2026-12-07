@@ -1,7 +1,10 @@
 import fs from 'fs';
 import { execSync } from 'child_process';
 
-const draftPath = process.argv[2] || 'draft.txt';
+const args = process.argv.slice(2);
+const bookFlagIdx = args.indexOf('--book');
+const targetSlug = bookFlagIdx !== -1 && args[bookFlagIdx + 1] ? args[bookFlagIdx + 1] : 'the-fuse';
+const draftPath = args.find((a, i) => !a.startsWith('--') && (bookFlagIdx === -1 || i !== bookFlagIdx + 1)) || 'draft.txt';
 if (!fs.existsSync(draftPath)) {
   console.error(`❌ Missing ${draftPath}. Paste your chapter from ChatGPT into ${draftPath} and run again.`);
   process.exit(1);
@@ -13,9 +16,9 @@ const raw = fs
   .replace(/<ADDITIONAL_METADATA>[\s\S]*?<\/ADDITIONAL_METADATA>/g, '');
 const lines = raw.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
 
-const titleLine = lines.find(l => /^Chapter\s+[IVXLC]+\s+—/i.test(l));
+const titleLine = lines.find(l => /^(Chapter|Night|Session)\s+[IVXLC0-9]+\s+—/i.test(l) || /^(Prologue|Epilogue)\b/i.test(l));
 if (!titleLine) {
-  console.error('❌ Could not find a chapter title line like "Chapter VII — ..."');
+  console.error('❌ Could not find a title line like "Chapter VII — ..." or "Night I — ..."');
   process.exit(1);
 }
 

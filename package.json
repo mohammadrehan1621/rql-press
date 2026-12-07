@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "publish-chapter": "node scripts/publish-chapter.mjs",
+    "export-book": "node scripts/export-book.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },
