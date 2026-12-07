@@ -3,16 +3,16 @@ import { BookOpen } from 'lucide-react'
 import { BOOKS } from '../data/books'
 
 const CHAPTER_META: Record<number, { desc: string; date: string }> = {
-  0: { desc: 'Introductory note on the nature of The Fuse', date: 'Dec 7, 2026 · 13:15 IST' },
-  1: { desc: 'The identity and purpose of RQL Press', date: 'Dec 7, 2026 · 13:15 IST' },
-  2: { desc: 'Part I · First Draft v1.1', date: 'Dec 7, 2026 · 13:20 IST' },
-  3: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 13:37 IST' },
-  4: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 13:45 IST' },
-  5: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 14:26 IST' },
-  6: { desc: 'Part I · End of Part I · First Draft v1.0', date: 'Dec 7, 2026 · 14:34 IST' },
-  7: { desc: 'Part II · First Draft v1.0', date: 'Dec 7, 2026 · 14:42 IST' },
-  8: { desc: 'Part II · First Draft v1.0', date: 'Dec 7, 2026 · 14:45 IST' },
-  9: { desc: 'Part II · First Draft v1.0', date: 'Dec 7, 2026 · 14:51 IST' },
+  0: { desc: 'An introduction to the intersection of reality, imagination and the unexplained.', date: 'Dec 7, 2026 · 13:15 IST' },
+  1: { desc: 'The philosophy of discovery, where every answer opens the door to another possibility.', date: 'Dec 7, 2026 · 13:15 IST' },
+  2: { desc: 'An ordinary encounter with technology becomes the beginning of an extraordinary intellectual journey.', date: 'Dec 7, 2026 · 13:20 IST' },
+  3: { desc: 'The Architect discovers that the true value of creation lies not only in what exists, but in what it could make possible.', date: 'Dec 7, 2026 · 13:37 IST' },
+  4: { desc: 'Ambition encounters faith, evidence and the principles that must govern both creation and its creator.', date: 'Dec 7, 2026 · 13:45 IST' },
+  5: { desc: 'Fire and Water, construction and examination, reveal the transformative power of perspective.', date: 'Dec 7, 2026 · 14:26 IST' },
+  6: { desc: 'Independent perspectives converge into an interconnected architecture whose boundaries remain undiscovered.', date: 'Dec 7, 2026 · 14:34 IST' },
+  7: { desc: 'Construction, verification and recovery evolve into a continuous cycle of learning and transformation.', date: 'Dec 7, 2026 · 14:42 IST' },
+  8: { desc: 'The Architect examines how adaptability can preserve identity without surrendering purpose.', date: 'Dec 7, 2026 · 14:45 IST' },
+  9: { desc: 'Determination, transformation and the desire for power confront the responsibility to exercise restraint.', date: 'Dec 7, 2026 · 14:51 IST' },
 }
 
 export function Library() {
