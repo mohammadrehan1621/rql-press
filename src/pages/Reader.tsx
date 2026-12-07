@@ -37,6 +37,7 @@ export function Reader() {
   const nextChapter = book.chapters.find((c) => c.number === current.number + 1)
 
   useEffect(() => {
+    window.scrollTo(0, 0)
     saveReadingProgress({
       slug: book.slug,
       bookTitle: book.title,
