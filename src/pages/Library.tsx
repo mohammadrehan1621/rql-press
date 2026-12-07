@@ -43,13 +43,13 @@ export function Library() {
                   <p className="font-mono text-[11px] tracking-widest text-[#9A7B3E] uppercase">
                     {book.author}
                   </p>
-                  <h2 className="mt-1 font-serif text-3xl font-semibold">{book.title}</h2>
-                  <p className="mt-2 font-serif text-sm italic text-[#57534E]">{book.subtitle}</p>
+                  <h2 className="mt-1 font-serif text-3xl font-semibold sm:text-4xl">{book.title}</h2>
+                  <p className="mt-2 font-serif text-base italic text-[#57534E]">{book.subtitle}</p>
                   <div className="mt-4 flex flex-wrap gap-2">
                     {book.editions.map((ed) => (
                       <span
                         key={ed}
-                        className="border border-[#1B1917]/15 px-2.5 py-0.5 font-mono text-[10px] uppercase"
+                        className="border border-[#1B1917]/15 px-3 py-1 font-mono text-xs uppercase"
                       >
                         {ed}
                       </span>
@@ -65,16 +65,16 @@ export function Library() {
                 </Link>
               </div>
               <div className="mt-6 border-t border-[#1B1917]/10 pt-4">
-                  <p className="font-mono text-[10px] tracking-widest text-[#78716C] uppercase">
+                  <p className="font-mono text-xs tracking-widest text-[#78716C] uppercase">
                     Chapter Index
                   </p>
                   <div className="mt-3 overflow-x-auto">
                     <table className="w-full border-collapse text-left">
                       <thead>
-                        <tr className="border-b border-[#1B1917]/10 font-mono text-[10px] tracking-wider text-[#78716C] uppercase">
-                          <th className="py-2 pr-4 font-normal">Name</th>
-                          <th className="py-2 pr-4 font-normal">Description</th>
-                          <th className="py-2 font-normal whitespace-nowrap">Date &amp; Time</th>
+                        <tr className="border-b border-[#1B1917]/10 font-mono text-xs tracking-wider text-[#78716C] uppercase">
+                          <th className="py-2.5 pr-4 font-normal">Name</th>
+                          <th className="py-2.5 pr-4 font-normal">Description</th>
+                          <th className="py-2.5 font-normal whitespace-nowrap">Date &amp; Time</th>
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#1B1917]/5">
@@ -82,18 +82,18 @@ export function Library() {
                           const meta = CHAPTER_META[ch.number]
                           return (
                             <tr key={ch.number} className="group transition-colors hover:bg-[#1B1917]/[0.02]">
-                              <td className="py-2.5 pr-4">
+                              <td className="py-3 pr-4">
                                 <Link
                                   to={`/read/${book.slug}/${ch.number}`}
-                                  className="font-serif text-sm text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
+                                  className="font-serif text-base text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
                                 >
                                   {ch.title}
                                 </Link>
                               </td>
-                              <td className="py-2.5 pr-4 font-serif text-xs text-[#57534E]">
+                              <td className="py-3 pr-4 font-serif text-sm text-[#57534E]">
                                 {meta?.desc ?? 'Chapter'}
                               </td>
-                              <td className="py-2.5 font-mono text-[11px] text-[#78716C] whitespace-nowrap">
+                              <td className="py-3 font-mono text-xs text-[#78716C] whitespace-nowrap">
                                 {meta?.date ?? '—'}
                               </td>
                             </tr>
