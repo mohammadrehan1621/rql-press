@@ -30,6 +30,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   24: { desc: 'The Architect establishes the foundations of a specialized fleet of creations, exploring independence, collective capabilities and sustainable expansion as the living ecosystem prepares to enter its first distinct territory.', date: 'Dec 7, 2026 · 17:02 IST' },
   25: { desc: 'The Architect establishes the first specialized layer of the living ecosystem, discovering how deep domain understanding, independent expertise and continuous recalibration transform individual programs into an interconnected architecture of knowledge.', date: 'Dec 7, 2026 · 17:11 IST' },
   26: { desc: 'The Architect explores the movement of specialized knowledge across disciplines, discovering how independent territories can exchange experience, transform inherited capabilities and reveal possibilities beyond their original boundaries.', date: 'Dec 7, 2026 · 17:16 IST' },
+  27: { desc: 'The Architect constructs the bridges through which specialized knowledge can travel, transform and return, revealing the importance of meaningful communication, intellectual independence and interconnected architectural evolution.', date: 'Dec 7, 2026 · 17:22 IST' },
 }
 
 export function Library() {
