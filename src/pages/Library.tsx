@@ -85,15 +85,15 @@ export function Library() {
                               <td className="py-3 pr-4">
                                 <Link
                                   to={`/read/${book.slug}/${ch.number}`}
-                                  className="font-serif text-base text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
+                                  className="font-serif text-lg text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
                                 >
                                   {ch.title}
                                 </Link>
                               </td>
-                              <td className="py-3 pr-4 font-serif text-sm text-[#57534E]">
+                              <td className="py-3.5 pr-4 font-serif text-base text-[#57534E]">
                                 {meta?.desc ?? 'Chapter'}
                               </td>
-                              <td className="py-3 font-mono text-xs text-[#78716C] whitespace-nowrap">
+                              <td className="py-3.5 font-mono text-sm text-[#78716C] whitespace-nowrap">
                                 {meta?.date ?? '—'}
                               </td>
                             </tr>
