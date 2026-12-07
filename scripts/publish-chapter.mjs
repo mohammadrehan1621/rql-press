@@ -64,7 +64,7 @@ const dateStr = now.toLocaleDateString('en-US', { month: 'short', day: 'numeric'
 const timeStr = now.toTimeString().slice(0, 5) + ' IST';
 const descText = customDesc || `${partShort} · ${draftLine}`;
 const metaLine = `  ${nextNum}: { desc: '${esc(descText)}', date: '${dateStr} · ${timeStr}' },`;
-lib = lib.replace(/(\n\s*\d+:\s*\{[^\n]+\},\n\})/, (m, g1) => g1.replace(/\n\}$/, `\n${metaLine}\n}`));
+lib = lib.replace(/(\r?\n\s*\d+:\s*\{[^\r\n]+\},\r?\n\})/, (m, g1) => g1.replace(/\r?\n\}$/, `${nl}${metaLine}${nl}}`));
 fs.writeFileSync(libPath, lib, 'utf8');
 
 console.log(`✅ Added "${titleLine}" (number: ${nextNum}, ${paras.length} paragraphs)`);

@@ -27,6 +27,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   21: { desc: 'The Ash Ledger evolves into an architecture of accumulated experience as the Architect explores institutional memory, inherited mistakes and the possibility of transforming past failures into knowledge for future creation.', date: 'Dec 7, 2026 · 16:45 IST' },
   22: { desc: 'The first two programs succeed within their boundaries, yet their very completion reveals deeper questions of purpose, orchestration and what an unfinished machine might eventually become.', date: 'Dec 7, 2026 · 16:50 IST' },
   23: { desc: 'Independent creations achieve their first meaningful convergence as the Architect explores collective capabilities, coordination and intellectual independence, revealing the foundations of a living ecosystem while preserving the uncertainty of the Anomaly.', date: 'Dec 7, 2026 · 16:59 IST' },
+  24: { desc: 'The Architect establishes the foundations of a specialized fleet of creations, exploring independence, collective capabilities and sustainable expansion as the living ecosystem prepares to enter its first distinct territory.', date: 'Dec 7, 2026 · 17:02 IST' },
 }
 
 export function Library() {
