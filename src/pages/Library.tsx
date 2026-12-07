@@ -106,6 +106,8 @@ export function Library() {
                                   ? 'Part II — The Architecture of Thought'
                                   : ch.number === 15
                                     ? 'Part III — The Architecture of Creation'
+                                    : ch.number === 24
+                                      ? 'Part IV — The Living Ecosystem'
                                     : null
                           return (
                             <>
