@@ -23,6 +23,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   17: { desc: 'Individual creation evolves into a disciplined architecture of repeatable construction as the Architect examines purpose, methodology, intellectual independence and the necessity of meaningful opposition.', date: 'Dec 7, 2026 · 16:07 IST' },
   18: { desc: 'Opposition becomes an instrument of creation as the Architect explores independent examination, strategic preparation, resilience and the transformative relationship between constructive ambition and disciplined criticism.', date: 'Dec 7, 2026 · 16:24 IST' },
   19: { desc: 'Construction and opposition converge into the twenty-six gates as the Architect establishes a closed-loop architecture of creation, verification, accumulated knowledge and continuous evolution.', date: 'Dec 7, 2026 · 16:29 IST' },
+  20: { desc: 'AEGIS, CHAOS and PHOENIX emerge as an architecture of examination, opposition and recovery, forcing the Architect to confront the limitations of prevention, the preservation of failure and the possibility of creation surviving its creator.', date: 'Dec 7, 2026 · 16:38 IST' },
 }
 
 export function Library() {
