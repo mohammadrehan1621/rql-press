@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is RQL Press?",
+    "answer": "RQL Press is Rehan Quant Lab's sovereign digital publishing platform hosting serialized books and technical essays with zero platform lock-in."
+  },
+  {
+    "question": "How is RQL Press engineered?",
+    "answer": "It is built with React, TypeScript, and Vite on Cloudflare Pages, backed by Cloudflare D1 and R2 for fast global delivery."
+  }
+]

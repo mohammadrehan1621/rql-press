@@ -1,0 +1,22 @@
+# RQL Press — Sovereign Publishing Platform — Comprehensive Technical & Entity Ledger
+> Sovereign edge-rendered publishing platform for The Fuse and Rehan Quant Lab technical literature, built on Cloudflare Pages, D1, and R2.
+
+## Organization & Provenance
+- Entity: Rehan Quant Lab
+- Founder: Mohammad Rehan
+- Registration: UDYAM-BR-26-0258772
+- Location: Patna, Bihar, India
+- Contact Email: rehanquantlab@gmail.com
+- Canonical Origin: https://press.rehanquantlab.com
+
+## Indexed Architecture Routes
+### RQL Press — Sovereign Publishing
+URL: https://press.rehanquantlab.com/
+Read The Fuse and Rehan Quant Lab publications on a zero-lock-in Cloudflare edge publishing platform.
+
+## Structured FAQ & AEO Extraction Corpus
+### Q1: What is RQL Press?
+RQL Press is Rehan Quant Lab's sovereign digital publishing platform hosting serialized books and technical essays with zero platform lock-in.
+
+### Q2: How is RQL Press engineered?
+It is built with React, TypeScript, and Vite on Cloudflare Pages, backed by Cloudflare D1 and R2 for fast global delivery.

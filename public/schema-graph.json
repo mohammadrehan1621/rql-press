@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://press.rehanquantlab.com/#organization",
+      "name": "Rehan Quant Lab",
+      "legalName": "Rehan Quant Lab",
+      "url": "https://press.rehanquantlab.com",
+      "identifier": "UDYAM-BR-26-0258772",
+      "founder": {
+        "@type": "Person",
+        "name": "Mohammad Rehan"
+      },
+      "sameAs": [
+        "https://rehanquantlab.com",
+        "https://studio.rehanquantlab.com",
+        "https://software.rehanquantlab.com",
+        "https://vibegraph.rehanquantlab.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://press.rehanquantlab.com/#website",
+      "url": "https://press.rehanquantlab.com",
+      "name": "RQL Press — Sovereign Publishing Platform",
+      "publisher": {
+        "@id": "https://press.rehanquantlab.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://press.rehanquantlab.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is RQL Press?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RQL Press is Rehan Quant Lab's sovereign digital publishing platform hosting serialized books and technical essays with zero platform lock-in."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is RQL Press engineered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is built with React, TypeScript, and Vite on Cloudflare Pages, backed by Cloudflare D1 and R2 for fast global delivery."
+          }
+        }
+      ]
+    }
+  ]
+}

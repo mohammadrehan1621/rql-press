@@ -1,0 +1,39 @@
+{
+  "siteName": "RQL Press — Sovereign Publishing Platform",
+  "siteUrl": "https://press.rehanquantlab.com",
+  "summary": "Sovereign edge-rendered publishing platform for The Fuse and Rehan Quant Lab technical literature, built on Cloudflare Pages, D1, and R2.",
+  "organization": {
+    "name": "Rehan Quant Lab",
+    "legalName": "Rehan Quant Lab",
+    "founder": "Mohammad Rehan",
+    "registrationId": "UDYAM-BR-26-0258772",
+    "location": "Patna, Bihar, India",
+    "email": "rehanquantlab@gmail.com",
+    "sameAs": [
+      "https://rehanquantlab.com",
+      "https://studio.rehanquantlab.com",
+      "https://software.rehanquantlab.com",
+      "https://vibegraph.rehanquantlab.com"
+    ]
+  },
+  "routes": [
+    {
+      "path": "/",
+      "title": "RQL Press — Sovereign Publishing",
+      "description": "Read The Fuse and Rehan Quant Lab publications on a zero-lock-in Cloudflare edge publishing platform.",
+      "priority": "1.00",
+      "changefreq": "weekly"
+    }
+  ],
+  "privateNoindexRoutes": [],
+  "faqs": [
+    {
+      "question": "What is RQL Press?",
+      "answer": "RQL Press is Rehan Quant Lab's sovereign digital publishing platform hosting serialized books and technical essays with zero platform lock-in."
+    },
+    {
+      "question": "How is RQL Press engineered?",
+      "answer": "It is built with React, TypeScript, and Vite on Cloudflare Pages, backed by Cloudflare D1 and R2 for fast global delivery."
+    }
+  ]
+}
