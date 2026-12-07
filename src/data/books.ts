@@ -106,7 +106,6 @@ export const BOOKS: Book[] = [
         number: 3,
         title: 'Chapter II — The Ledger of Possibility',
         paragraphs: [
-          '<USER_REQUEST>',
           'Part I — The Unspoken Ambition',
           'Not everything of value can be entered into a ledger. And not everything entered into a ledger possesses value.',
           'He had begun counting the things he had created.',
@@ -348,7 +347,6 @@ export const BOOKS: Book[] = [
           'He looked at that emptiness longer than he looked at everything else.',
           'Then he began wondering what principles would be necessary to govern whatever might eventually fill it.',
           'End of Chapter II',
-          '</USER_REQUEST>',
           '<ADDITIONAL_METADATA>',
           'The current local time is: 2026-12-07T13:31:17+05:30.',
           '</ADDITIONAL_METADATA>',
