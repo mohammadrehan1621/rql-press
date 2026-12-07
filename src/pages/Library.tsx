@@ -19,6 +19,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   13: { desc: 'Independent structures confront the limitations of isolation as the Architect explores interdependence, collective evolution and continuous recalibration, while an unidentified relationship deepens the unresolved Anomaly.', date: 'Dec 7, 2026 · 15:30 IST' },
   14: { desc: 'A failure within the verification mechanism forces the Architect to confront the limitations of authority, recursive examination and inherited assumptions, while a missing historical record deepens the unresolved Anomaly.', date: 'Dec 7, 2026 · 15:34 IST' },
   15: { desc: 'The Architect transforms philosophical ambition into practical creation, discovering how functioning simplicity, disciplined verification and small achievements can establish the foundations of extraordinary possibilities.', date: 'Dec 7, 2026 · 15:48 IST' },
+  16: { desc: 'The Architect confronts the invisible foundations of creation, examining dependency, trust and technical integrity as the ambition of enduring architecture meets the discipline of empirical engineering.', date: 'Dec 7, 2026 · 16:00 IST' },
 }
 
 export function Library() {
