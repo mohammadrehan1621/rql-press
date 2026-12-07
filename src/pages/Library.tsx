@@ -2,6 +2,16 @@ import { Link } from 'react-router-dom'
 import { BookOpen } from 'lucide-react'
 import { BOOKS } from '../data/books'
 
+const CHAPTER_META: Record<number, { desc: string; date: string }> = {
+  0: { desc: 'Introductory note on the nature of The Fuse', date: 'Dec 7, 2026 · 13:15 IST' },
+  1: { desc: 'The identity and purpose of RQL Press', date: 'Dec 7, 2026 · 13:15 IST' },
+  2: { desc: 'Part I · First Draft v1.1', date: 'Dec 7, 2026 · 13:20 IST' },
+  3: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 13:37 IST' },
+  4: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 13:45 IST' },
+  5: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 14:26 IST' },
+  6: { desc: 'Part I · End of Part I · First Draft v1.0', date: 'Dec 7, 2026 · 14:34 IST' },
+}
+
 export function Library() {
   return (
     <div className="min-h-screen bg-[#F7F3EA] px-6 py-16 text-[#1B1917]">
@@ -44,16 +54,39 @@ export function Library() {
                   <p className="font-mono text-[10px] tracking-widest text-[#78716C] uppercase">
                     Chapter Index
                   </p>
-                  <div className="mt-2 flex flex-col gap-1.5">
-                    {[...book.chapters].sort((a, b) => a.number - b.number).map((ch) => (
-                      <Link
-                        key={ch.number}
-                        to={`/read/${book.slug}/${ch.number}`}
-                        className="font-serif text-sm text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 hover:text-[#9A7B3E]"
-                      >
-                        {ch.title}
-                      </Link>
-                    ))}
+                  <div className="mt-3 overflow-x-auto">
+                    <table className="w-full border-collapse text-left">
+                      <thead>
+                        <tr className="border-b border-[#1B1917]/10 font-mono text-[10px] tracking-wider text-[#78716C] uppercase">
+                          <th className="py-2 pr-4 font-normal">Name</th>
+                          <th className="py-2 pr-4 font-normal">Description</th>
+                          <th className="py-2 font-normal whitespace-nowrap">Date &amp; Time</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-[#1B1917]/5">
+                        {[...book.chapters].sort((a, b) => a.number - b.number).map((ch) => {
+                          const meta = CHAPTER_META[ch.number]
+                          return (
+                            <tr key={ch.number} className="group transition-colors hover:bg-[#1B1917]/[0.02]">
+                              <td className="py-2.5 pr-4">
+                                <Link
+                                  to={`/read/${book.slug}/${ch.number}`}
+                                  className="font-serif text-sm text-[#1B1917] underline decoration-[#9A7B3E]/40 underline-offset-4 group-hover:text-[#9A7B3E]"
+                                >
+                                  {ch.title}
+                                </Link>
+                              </td>
+                              <td className="py-2.5 pr-4 font-serif text-xs text-[#57534E]">
+                                {meta?.desc ?? 'Chapter'}
+                              </td>
+                              <td className="py-2.5 font-mono text-[11px] text-[#78716C] whitespace-nowrap">
+                                {meta?.date ?? '—'}
+                              </td>
+                            </tr>
+                          )
+                        })}
+                      </tbody>
+                    </table>
                   </div>
                 </div>
               </div>
