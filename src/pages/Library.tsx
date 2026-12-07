@@ -10,6 +10,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   4: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 13:45 IST' },
   5: { desc: 'Part I · First Draft v1.0', date: 'Dec 7, 2026 · 14:26 IST' },
   6: { desc: 'Part I · End of Part I · First Draft v1.0', date: 'Dec 7, 2026 · 14:34 IST' },
+  7: { desc: 'Part II · First Draft v1.0', date: 'Dec 7, 2026 · 14:42 IST' },
 }
 
 export function Library() {
