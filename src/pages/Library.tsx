@@ -17,6 +17,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   11: { desc: 'Agreement, disagreement and uncertainty confront the authority of evidence as the Architect examines the relationship between knowledge, faith, truth and intellectual humility.', date: 'Dec 7, 2026 · 15:10 IST' },
   12: { desc: 'Twenty principles and fifteen perspectives converge into an architecture of three hundred voices as the Architect explores collective intelligence, independent thought and the boundaries of understanding, while an unattributed question deepens the unresolved Anomaly.', date: 'Dec 7, 2026 · 15:18 IST' },
   13: { desc: 'Independent structures confront the limitations of isolation as the Architect explores interdependence, collective evolution and continuous recalibration, while an unidentified relationship deepens the unresolved Anomaly.', date: 'Dec 7, 2026 · 15:30 IST' },
+  14: { desc: 'A failure within the verification mechanism forces the Architect to confront the limitations of authority, recursive examination and inherited assumptions, while a missing historical record deepens the unresolved Anomaly.', date: 'Dec 7, 2026 · 15:34 IST' },
 }
 
 export function Library() {
