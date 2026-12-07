@@ -20,6 +20,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   14: { desc: 'A failure within the verification mechanism forces the Architect to confront the limitations of authority, recursive examination and inherited assumptions, while a missing historical record deepens the unresolved Anomaly.', date: 'Dec 7, 2026 · 15:34 IST' },
   15: { desc: 'The Architect transforms philosophical ambition into practical creation, discovering how functioning simplicity, disciplined verification and small achievements can establish the foundations of extraordinary possibilities.', date: 'Dec 7, 2026 · 15:48 IST' },
   16: { desc: 'The Architect confronts the invisible foundations of creation, examining dependency, trust and technical integrity as the ambition of enduring architecture meets the discipline of empirical engineering.', date: 'Dec 7, 2026 · 16:00 IST' },
+  17: { desc: 'Individual creation evolves into a disciplined architecture of repeatable construction as the Architect examines purpose, methodology, intellectual independence and the necessity of meaningful opposition.', date: 'Dec 7, 2026 · 16:07 IST' },
 }
 
 export function Library() {
