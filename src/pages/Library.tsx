@@ -57,6 +57,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   51: { desc: 'A controlled experiment reveals that its own test cases already contained the distinctions it hoped to discover, leaving the larger claim suspended with a sharper question.', date: 'Dec 8, 2026 · 13:50 IST' },
   52: { desc: 'The mystery of the unmatched catalogue reference resolves into an ordinary interface flaw, yet redirects the Architect\'s attention toward the unrepresented relationships between questions.', date: 'Dec 8, 2026 · 13:51 IST' },
   53: { desc: 'Ivo maps the relationships between inquiries themselves, only for Elias to expose that the diagram omits the observer\'s own selection rules—forcing a more honest account of how patterns appear.', date: 'Dec 8, 2026 · 13:52 IST' },
+  54: { desc: 'When the experimental collection is turned inward on its own rules, it generates a question that challenges the Architect\'s own authority—forcing him to separate examination from control.', date: 'Dec 8, 2026 · 13:54 IST' },
 }
 
 export function Library() {
