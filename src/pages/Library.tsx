@@ -39,6 +39,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   33: { desc: 'The Architect constructs a council of specialists where dissent is treated as a formal responsibility, exposing the illusion of repeated agreement and the need to preserve institutional experience.', date: 'Dec 8, 2026 · 12:26 IST' },
   34: { desc: 'The Architect confronts the hazards of an unexamined archive, separating relevance from truth and building a collective memory that preserves questions, evidence and boundaries rather than obsolete answers.', date: 'Dec 8, 2026 · 12:26 IST' },
   35: { desc: 'The Architect designs the Neural Core—not as a ruler of the ecosystem, but as a bounded coordinating capability subject to independent examination, recovery and the strength of the foundations beneath it.', date: 'Dec 8, 2026 · 12:27 IST' },
+  36: { desc: 'The Architect returns through the entire fleet in a second cycle of construction, refining its foundations so the Neural Core can begin coordinating capabilities across the ecosystem.', date: 'Dec 8, 2026 · 12:28 IST' },
 }
 
 export function Library() {
