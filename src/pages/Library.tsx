@@ -49,6 +49,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   43: { desc: 'The Architect looks beneath the operating system to examine the hidden dependencies of his creations, discovering that abstractions conceal layers of responsibility that cannot be conquered by labels alone.', date: 'Dec 8, 2026 · 12:41 IST' },
   44: { desc: 'The Architect resists naming a missing component too early, discovering that an empty space in the diagram may represent an unfinished understanding rather than an unwritten program.', date: 'Dec 8, 2026 · 12:42 IST' },
   45: { desc: 'The Architect confronts the limits of what an archive can know, tracing derived claims back to their sources and distinguishing what is sufficient for action from what is sufficient for explanation.', date: 'Dec 8, 2026 · 12:42 IST' },
+  46: { desc: 'Ivo uncovers a recurring pattern across unrelated inquiries where missing distinctions emerge at the boundaries between responsibilities, prompting a disciplined test against selection bias and competing explanations.', date: 'Dec 8, 2026 · 12:43 IST' },
 }
 
 export function Library() {
