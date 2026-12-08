@@ -47,6 +47,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   41: { desc: 'As every answered question opens dozens of new inquiries, the Architect builds a disciplined architecture of inquiry that separates genuine requirements from painted doors.', date: 'Dec 8, 2026 · 12:40 IST' },
   42: { desc: 'The Architect tests whether existing creations can build new ones, discovering that faster construction still demands independent examination and pointing downward toward the hidden floor beneath the workshop.', date: 'Dec 8, 2026 · 12:40 IST' },
   43: { desc: 'The Architect looks beneath the operating system to examine the hidden dependencies of his creations, discovering that abstractions conceal layers of responsibility that cannot be conquered by labels alone.', date: 'Dec 8, 2026 · 12:41 IST' },
+  44: { desc: 'The Architect resists naming a missing component too early, discovering that an empty space in the diagram may represent an unfinished understanding rather than an unwritten program.', date: 'Dec 8, 2026 · 12:42 IST' },
 }
 
 export function Library() {
