@@ -37,6 +37,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   31: { desc: 'As cooperative arrangements between independent programs emerge as creations in their own right, the Architect examines institutional resilience, resource conflicts and whether a new kind of intelligence can arise from their relationships.', date: 'Dec 8, 2026 · 12:12 IST' },
   32: { desc: 'The Architect discovers that capabilities can reside not only within individual programs, but within the relationships between them, opening the inquiry into the architecture of intelligence.', date: 'Dec 8, 2026 · 12:25 IST' },
   33: { desc: 'The Architect constructs a council of specialists where dissent is treated as a formal responsibility, exposing the illusion of repeated agreement and the need to preserve institutional experience.', date: 'Dec 8, 2026 · 12:26 IST' },
+  34: { desc: 'The Architect confronts the hazards of an unexamined archive, separating relevance from truth and building a collective memory that preserves questions, evidence and boundaries rather than obsolete answers.', date: 'Dec 8, 2026 · 12:26 IST' },
 }
 
 export function Library() {
