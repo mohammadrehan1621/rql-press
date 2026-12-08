@@ -44,6 +44,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   38: { desc: 'Existing creations participate in identifying a missing capability and constructing a candidate successor, initiating the third cycle of construction under independent examination and human authority.', date: 'Dec 8, 2026 · 12:29 IST' },
   39: { desc: 'The Architect examines what it means for a system to go beyond its original instructions, separating unwritten sequences from genuine autonomy while standing at the edge of what the architecture can describe.', date: 'Dec 8, 2026 · 12:29 IST' },
   40: { desc: 'The Architect begins mapping what his creations cannot do, distinguishing missing distinctions from incompatible requirements so that failure becomes a disciplined boundary rather than a blind obstacle.', date: 'Dec 8, 2026 · 12:39 IST' },
+  41: { desc: 'As every answered question opens dozens of new inquiries, the Architect builds a disciplined architecture of inquiry that separates genuine requirements from painted doors.', date: 'Dec 8, 2026 · 12:40 IST' },
 }
 
 export function Library() {
