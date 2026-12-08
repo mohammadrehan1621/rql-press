@@ -41,6 +41,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   35: { desc: 'The Architect designs the Neural Core—not as a ruler of the ecosystem, but as a bounded coordinating capability subject to independent examination, recovery and the strength of the foundations beneath it.', date: 'Dec 8, 2026 · 12:27 IST' },
   36: { desc: 'The Architect returns through the entire fleet in a second cycle of construction, refining its foundations so the Neural Core can begin coordinating capabilities across the ecosystem.', date: 'Dec 8, 2026 · 12:28 IST' },
   37: { desc: 'The Architect defines the boundaries of operational autonomy for the Neural Core, separating capability from authority, halting unproductive loops and ensuring revoked permissions cannot be bypassed by recovery.', date: 'Dec 8, 2026 · 12:28 IST' },
+  38: { desc: 'Existing creations participate in identifying a missing capability and constructing a candidate successor, initiating the third cycle of construction under independent examination and human authority.', date: 'Dec 8, 2026 · 12:29 IST' },
 }
 
 export function Library() {
