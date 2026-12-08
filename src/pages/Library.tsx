@@ -55,6 +55,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   49: { desc: 'The team investigates a single unmatched reference in the trial catalogue, resisting premature explanations and refining the language of absence so that an unrecorded interval is not mistaken for proof.', date: 'Dec 8, 2026 · 13:48 IST' },
   50: { desc: 'An unexpected question printed during a routine recording test exposes a genuine gap in how the architecture determines whether two inquiries share the same purpose.', date: 'Dec 8, 2026 · 13:49 IST' },
   51: { desc: 'A controlled experiment reveals that its own test cases already contained the distinctions it hoped to discover, leaving the larger claim suspended with a sharper question.', date: 'Dec 8, 2026 · 13:50 IST' },
+  52: { desc: 'The mystery of the unmatched catalogue reference resolves into an ordinary interface flaw, yet redirects the Architect\'s attention toward the unrepresented relationships between questions.', date: 'Dec 8, 2026 · 13:51 IST' },
 }
 
 export function Library() {
