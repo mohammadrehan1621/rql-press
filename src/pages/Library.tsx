@@ -50,6 +50,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   44: { desc: 'The Architect resists naming a missing component too early, discovering that an empty space in the diagram may represent an unfinished understanding rather than an unwritten program.', date: 'Dec 8, 2026 · 12:42 IST' },
   45: { desc: 'The Architect confronts the limits of what an archive can know, tracing derived claims back to their sources and distinguishing what is sufficient for action from what is sufficient for explanation.', date: 'Dec 8, 2026 · 12:42 IST' },
   46: { desc: 'Ivo uncovers a recurring pattern across unrelated inquiries where missing distinctions emerge at the boundaries between responsibilities, prompting a disciplined test against selection bias and competing explanations.', date: 'Dec 8, 2026 · 12:43 IST' },
+  47: { desc: 'The Architect prepares the conditions for an open inquiry at the threshold of possibility, separating his own expectations from the evidence and leaving the conclusion unwritten until the examination speaks.', date: 'Dec 8, 2026 · 12:44 IST' },
 }
 
 export function Library() {
