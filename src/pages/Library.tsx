@@ -35,6 +35,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   29: { desc: 'The Architect establishes a disciplined rule of expansion, distinguishing between components, programs and layers while discovering that entering unfamiliar territories can expose hidden limitations in earlier creations.', date: 'Dec 8, 2026 · 12:11 IST' },
   30: { desc: 'When an unexamined integration silently alters historical reports, the Architect establishes the Law of Recalibration, requiring every addition to reconsider the obligations, dependencies and verified history of the entire fleet.', date: 'Dec 8, 2026 · 12:12 IST' },
   31: { desc: 'As cooperative arrangements between independent programs emerge as creations in their own right, the Architect examines institutional resilience, resource conflicts and whether a new kind of intelligence can arise from their relationships.', date: 'Dec 8, 2026 · 12:12 IST' },
+  32: { desc: 'The Architect discovers that capabilities can reside not only within individual programs, but within the relationships between them, opening the inquiry into the architecture of intelligence.', date: 'Dec 8, 2026 · 12:25 IST' },
 }
 
 export function Library() {
@@ -116,6 +117,8 @@ export function Library() {
                                     ? 'Part III — The Architecture of Creation'
                                     : ch.number === 24
                                       ? 'Part IV — The Living Ecosystem'
+                                      : ch.number === 32
+                                        ? 'Part V — The Architecture of Intelligence'
                                     : null
                           return (
                             <>
