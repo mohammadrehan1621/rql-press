@@ -45,6 +45,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   39: { desc: 'The Architect examines what it means for a system to go beyond its original instructions, separating unwritten sequences from genuine autonomy while standing at the edge of what the architecture can describe.', date: 'Dec 8, 2026 · 12:29 IST' },
   40: { desc: 'The Architect begins mapping what his creations cannot do, distinguishing missing distinctions from incompatible requirements so that failure becomes a disciplined boundary rather than a blind obstacle.', date: 'Dec 8, 2026 · 12:39 IST' },
   41: { desc: 'As every answered question opens dozens of new inquiries, the Architect builds a disciplined architecture of inquiry that separates genuine requirements from painted doors.', date: 'Dec 8, 2026 · 12:40 IST' },
+  42: { desc: 'The Architect tests whether existing creations can build new ones, discovering that faster construction still demands independent examination and pointing downward toward the hidden floor beneath the workshop.', date: 'Dec 8, 2026 · 12:40 IST' },
 }
 
 export function Library() {
