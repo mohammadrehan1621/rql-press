@@ -43,6 +43,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   37: { desc: 'The Architect defines the boundaries of operational autonomy for the Neural Core, separating capability from authority, halting unproductive loops and ensuring revoked permissions cannot be bypassed by recovery.', date: 'Dec 8, 2026 · 12:28 IST' },
   38: { desc: 'Existing creations participate in identifying a missing capability and constructing a candidate successor, initiating the third cycle of construction under independent examination and human authority.', date: 'Dec 8, 2026 · 12:29 IST' },
   39: { desc: 'The Architect examines what it means for a system to go beyond its original instructions, separating unwritten sequences from genuine autonomy while standing at the edge of what the architecture can describe.', date: 'Dec 8, 2026 · 12:29 IST' },
+  40: { desc: 'The Architect begins mapping what his creations cannot do, distinguishing missing distinctions from incompatible requirements so that failure becomes a disciplined boundary rather than a blind obstacle.', date: 'Dec 8, 2026 · 12:39 IST' },
 }
 
 export function Library() {
@@ -126,6 +127,8 @@ export function Library() {
                                       ? 'Part IV — The Living Ecosystem'
                                       : ch.number === 32
                                         ? 'Part V — The Architecture of Intelligence'
+                                        : ch.number === 40
+                                          ? 'Part VI — The Threshold of Possibility'
                                     : null
                           return (
                             <>
