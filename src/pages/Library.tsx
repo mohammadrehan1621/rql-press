@@ -33,6 +33,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   27: { desc: 'The Architect constructs the bridges through which specialized knowledge can travel, transform and return, revealing the importance of meaningful communication, intellectual independence and interconnected architectural evolution.', date: 'Dec 7, 2026 · 17:22 IST' },
   28: { desc: 'As the ecosystem learns to communicate across specialized territories, the Architect discovers that exchanging information is not equivalent to understanding its meaning, and that the language of existing capabilities may reveal the necessity of creations not yet conceived.', date: 'Dec 8, 2026 · 12:00 IST' },
   29: { desc: 'The Architect establishes a disciplined rule of expansion, distinguishing between components, programs and layers while discovering that entering unfamiliar territories can expose hidden limitations in earlier creations.', date: 'Dec 8, 2026 · 12:11 IST' },
+  30: { desc: 'When an unexamined integration silently alters historical reports, the Architect establishes the Law of Recalibration, requiring every addition to reconsider the obligations, dependencies and verified history of the entire fleet.', date: 'Dec 8, 2026 · 12:12 IST' },
 }
 
 export function Library() {
