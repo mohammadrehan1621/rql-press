@@ -59,6 +59,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   53: { desc: 'Ivo maps the relationships between inquiries themselves, only for Elias to expose that the diagram omits the observer\'s own selection rules—forcing a more honest account of how patterns appear.', date: 'Dec 8, 2026 · 13:52 IST' },
   54: { desc: 'When the experimental collection is turned inward on its own rules, it generates a question that challenges the Architect\'s own authority—forcing him to separate examination from control.', date: 'Dec 8, 2026 · 13:54 IST' },
   55: { desc: 'Tempted by the symmetry of his own diagram, the Architect submits his records to an outside reader and separates personal meaning from empirical evidence.', date: 'Dec 8, 2026 · 13:54 IST' },
+  56: { desc: 'Turning the inquiry inward on his own authority, the Architect names The Fuse and confronts a door that examines not his creations, but his own reasons for building them.', date: 'Dec 8, 2026 · 13:56 IST' },
 }
 
 export function Library() {
