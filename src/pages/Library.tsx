@@ -52,6 +52,7 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   46: { desc: 'Ivo uncovers a recurring pattern across unrelated inquiries where missing distinctions emerge at the boundaries between responsibilities, prompting a disciplined test against selection bias and competing explanations.', date: 'Dec 8, 2026 · 12:43 IST' },
   47: { desc: 'The Architect prepares the conditions for an open inquiry at the threshold of possibility, separating his own expectations from the evidence and leaving the conclusion unwritten until the examination speaks.', date: 'Dec 8, 2026 · 12:44 IST' },
   48: { desc: 'The first authorised inquiry yields modest, ordinary results—and a single unexamined count discrepancy—forcing the Architect to confront the difference between ambition and calculable probability.', date: 'Dec 8, 2026 · 13:41 IST' },
+  49: { desc: 'The team investigates a single unmatched reference in the trial catalogue, resisting premature explanations and refining the language of absence so that an unrecorded interval is not mistaken for proof.', date: 'Dec 8, 2026 · 13:48 IST' },
 }
 
 export function Library() {
