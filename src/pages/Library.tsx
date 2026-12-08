@@ -60,6 +60,51 @@ const CHAPTER_META: Record<number, { desc: string; date: string }> = {
   54: { desc: 'When the experimental collection is turned inward on its own rules, it generates a question that challenges the Architect\'s own authority—forcing him to separate examination from control.', date: 'Dec 8, 2026 · 13:54 IST' },
   55: { desc: 'Tempted by the symmetry of his own diagram, the Architect submits his records to an outside reader and separates personal meaning from empirical evidence.', date: 'Dec 8, 2026 · 13:54 IST' },
   56: { desc: 'Turning the inquiry inward on his own authority, the Architect names The Fuse and confronts a door that examines not his creations, but his own reasons for building them.', date: 'Dec 8, 2026 · 13:56 IST' },
+  57: { desc: 'The Architect audits his own authority, confronting the difference between the power needed to continue the work and the desire to prevent others from building differently.', date: 'Dec 8, 2026 · 14:19 IST' },
+  58: { desc: 'A modest thank-you letter from a record-keeping institution exposes the Architect\'s private hunger for recognition beyond ordinary usefulness.', date: 'Dec 8, 2026 · 14:19 IST' },
+  59: { desc: 'Centralising cross-territory approvals eliminates incompatible allocations on paper while silently creating costly delays outside the system\'s measurements.', date: 'Dec 8, 2026 · 14:19 IST' },
+  60: { desc: 'A visit to a satisfied institution reveals that automating reconciliation has quietly eroded a junior clerk\'s ability to understand why entries belong together.', date: 'Dec 8, 2026 · 14:19 IST' },
+  61: { desc: 'The Architect rejects an exclusive commercial agreement, choosing open cooperation with a smaller developer whose independent tool exposes a real limitation in his own bridge.', date: 'Dec 8, 2026 · 14:19 IST' },
+  62: { desc: 'Mara exposes how the Architect quietly deferred a comparative challenge to his own council, leading to protected funding for independent dissent.', date: 'Dec 8, 2026 · 14:19 IST' },
+  63: { desc: 'Independent investigator Nera demonstrates that a simpler checklist matches the full recursive council on ordinary disputes, freeing resources and reshaping deployment.', date: 'Dec 8, 2026 · 14:19 IST' },
+  64: { desc: 'Recognizing that human motives cannot be audited like machines, the Architect proposes an institutional structure where the creator can be opposed even when unwilling.', date: 'Dec 8, 2026 · 14:19 IST' },
+  65: { desc: 'Soren insists that authority be defined by the obligations it serves, leading to the first small charter governing the archive and its limits.', date: 'Dec 8, 2026 · 14:19 IST' },
+  66: { desc: 'Ivo demonstrates that a charter restraint can be bypassed through a legacy maintenance utility, prompting rules that bind even the creator.', date: 'Dec 8, 2026 · 14:19 IST' },
+  67: { desc: 'A scheduling keeper challenges the Architect\'s preferred vocabulary, proving that an institution can preserve its identity without demanding uniformity.', date: 'Dec 8, 2026 · 14:19 IST' },
+  68: { desc: 'A well-intended maintenance priority queue accidentally starves a small teaching department, separating sincerity of motive from actual consequence.', date: 'Dec 8, 2026 · 14:19 IST' },
+  69: { desc: 'The council outvotes the Architect\'s preferred research extension in favour of archive repairs, proving the institution can differ from its founder without halting.', date: 'Dec 8, 2026 · 14:19 IST' },
+  70: { desc: 'A premature reservation release cancels a practical examination for travelling learners, showing that technical recovery cannot restore lost human time.', date: 'Dec 8, 2026 · 14:19 IST' },
+  71: { desc: 'Falling request counts look like reduced demand in the metrics until a site visit reveals staff quietly bypassing the system in paper notebooks.', date: 'Dec 8, 2026 · 14:19 IST' },
+  72: { desc: 'Delegating routine decisions to automated rules does not remove human accountability; it creates the duty to maintain boundaries and protect the right to interrupt.', date: 'Dec 8, 2026 · 14:19 IST' },
+  73: { desc: 'Preparing a catalogue of inherited risks and obligations, the Architect calls for a full examination of what the ecosystem has become before planning succession.', date: 'Dec 8, 2026 · 14:19 IST' },
+  74: { desc: 'Ivo refuses to halt the live archive for a sweeping overhaul, turning the Grand Calibration into a disciplined, baseline-driven season of admission.', date: 'Dec 8, 2026 · 14:19 IST' },
+  75: { desc: 'Expanding the catalogue to include human procedures, clocks and external rates reveals how much of the ecosystem\'s certainty was previously unexamined.', date: 'Dec 8, 2026 · 14:19 IST' },
+  76: { desc: 'Nera helps turn the Fifteen Mirrors upon themselves, separating conceptual completeness from the operational cost of invoking every perspective.', date: 'Dec 8, 2026 · 14:19 IST' },
+  77: { desc: 'Examining the three hundred positions of principles and mirrors, the team distinguishes overlapping ideals and records tensions without turning ethics into a formula.', date: 'Dec 8, 2026 · 14:19 IST' },
+  78: { desc: 'CHAOS tests interacting failures across isolated copies, exposing a duplicate obligation that only appears when territories recover to different points in their histories.', date: 'Dec 8, 2026 · 14:19 IST' },
+  79: { desc: 'By separating unverified material awaiting examination from verified records, the archive adapts to unfamiliar sources without losing its original purpose.', date: 'Dec 8, 2026 · 14:19 IST' },
+  80: { desc: 'Testing PHOENIX reveals a circular dependency in recovery alerts and turns failure records into transferable obligation descriptions across territories.', date: 'Dec 8, 2026 · 14:19 IST' },
+  81: { desc: 'Soren audits the Architect\'s own past decisions, removing routine founder approvals and preparing an exercise in temporary absence.', date: 'Dec 8, 2026 · 14:19 IST' },
+  82: { desc: 'A new baseline is signed with AEGIS, CHAOS, PHOENIX and Nera\'s comparisons intact—establishing continuity of responsibilities as the institution prepares for succession.', date: 'Dec 8, 2026 · 14:19 IST' },
+  83: { desc: 'Ari Sen enters the workshop as the first successor—chosen not to imitate the Architect\'s ambitions, but to examine inherited obligations independently.', date: 'Dec 8, 2026 · 14:19 IST' },
+  84: { desc: 'Ari maps independent institutions that adapted small pieces of the ecosystem for their own purposes, showing how an idea acquires an independent life.', date: 'Dec 8, 2026 · 14:19 IST' },
+  85: { desc: 'During a thirty-day founder absence, the council resolves an unallocated partial-release request under the charter, proving the institution can govern itself.', date: 'Dec 8, 2026 · 14:19 IST' },
+  86: { desc: 'Exercises derived from past failures and independent archive exports shift continuity from preserving specific objects to preserving judgement and commitments.', date: 'Dec 8, 2026 · 14:19 IST' },
+  87: { desc: 'Ari challenges the mandatory use of the Fifteen Mirrors on narrow disputes, winning approval for alternative methods while preserving the Architect\'s right to dissent.', date: 'Dec 8, 2026 · 14:19 IST' },
+  88: { desc: 'Ari separates unrelated unresolved entries in the summaries, and the Architect leaves a letter freeing future keepers from defending his personal hypotheses.', date: 'Dec 8, 2026 · 14:19 IST' },
+  89: { desc: 'Testing three illustrative century-long histories, the Architect reinterprets \'Build like a dynasty to rule eternity\' as preparing the institution for its first year without him.', date: 'Dec 8, 2026 · 14:19 IST' },
+  90: { desc: 'The succession charter grants future keepers the right to leave, revise purposes and pursue inquiries the founder never chose.', date: 'Dec 8, 2026 · 14:19 IST' },
+  91: { desc: 'Years later, an unfamiliar outside organisation builds a new obligation-transfer mechanism from preserved ideas—answering the Architect\'s search without needing his control.', date: 'Dec 8, 2026 · 14:19 IST' },
+  92: { desc: 'Continuity is not established merely by the preservation of the material through which something first became possible.', date: 'Dec 8, 2026 · 14:19 IST' },
+  93: { desc: 'The survival of a question does not require every generation to give it the same answer, or even to ask it in the same words.', date: 'Dec 8, 2026 · 14:19 IST' },
+  94: { desc: 'Returning to a beginning is not the same as returning to the understanding with which it was first encountered.', date: 'Dec 8, 2026 · 14:19 IST' },
+  95: { desc: 'An explanation becomes no more complete through the importance a person wishes to assign to it.', date: 'Dec 8, 2026 · 14:19 IST' },
+  96: { desc: 'The limits of a description may reveal a limitation in the observer without establishing a corresponding limitation in the thing observed.', date: 'Dec 8, 2026 · 14:19 IST' },
+  97: { desc: 'The absence of an answer is not a command to manufacture one.', date: 'Dec 8, 2026 · 14:19 IST' },
+  98: { desc: 'The last examination conducted by a creator need not be the last examination of the creation.', date: 'Dec 8, 2026 · 14:19 IST' },
+  99: { desc: 'The circumstances of a beginning can establish a history without establishing the limits of every future circumstance.', date: 'Dec 8, 2026 · 14:19 IST' },
+  100: { desc: 'An ending may establish that an account has been completed without establishing that everything of which it is an account has ended.', date: 'Dec 8, 2026 · 14:19 IST' },
+  101: { desc: 'A fragment may preserve the beginning of an inquiry without preserving the understanding of the person who began it.', date: 'Dec 8, 2026 · 14:19 IST' },
 }
 
 export function Library() {
@@ -147,6 +192,26 @@ export function Library() {
                                           ? 'Part VI — The Threshold of Possibility'
                                           : ch.number === 48
                                             ? 'Part VII — The Fuse'
+                                            : ch.number === 57
+                                              ? 'Part VIII — The Other Half of the Heart'
+                                              : ch.number === 65
+                                                ? 'Part IX — The Burden of Creation'
+                                                : ch.number === 74
+                                                  ? 'Part X — The Grand Calibration'
+                                                  : ch.number === 83
+                                                    ? 'Part XI — The Inheritance of Tomorrow'
+                                                    : ch.number === 92
+                                                      ? 'Part XII — Beyond the Beginning'
+                                            : ch.number === 57
+                                              ? 'Part VIII — The Other Half of the Heart'
+                                              : ch.number === 65
+                                                ? 'Part IX — The Burden of Creation'
+                                                : ch.number === 74
+                                                  ? 'Part X — The Grand Calibration'
+                                                  : ch.number === 83
+                                                    ? 'Part XI — The Inheritance of Tomorrow'
+                                                    : ch.number === 92
+                                                      ? 'Part XII — Beyond the Beginning'
                                     : null
                           return (
                             <>
