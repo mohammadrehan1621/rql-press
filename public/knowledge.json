@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0.0",
+  "parentRegistryVersion": "1.1.0",
+  "updatedAt": "2026-12-25",
+  "domain": "https://press.rehanquantlab.com",
+  "parentOrganizationId": "https://rehanquantlab.com/#organization",
+  "purpose": "Sovereign digital publishing platform for Rehan Quant Lab books and technical literature.",
+  "publicationsUrl": "https://press.rehanquantlab.com/publications.json",
+  "schemaUrl": "https://press.rehanquantlab.com/schema.jsonld",
+  "access": "public"
+}

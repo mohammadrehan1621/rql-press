@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-25",
+  "parentOrganizationId": "https://rehanquantlab.com/#organization",
+  "parentInstitution": "Rehan Quant Lab",
+  "division": "RQL Press",
+  "founder": "Mohammad Rehan",
+  "registration": "UDYAM-BR-26-0258772",
+  "location": "Patna, Bihar, India",
+  "contactEmail": "support@rehanquantlab.com",
+  "domain": "https://press.rehanquantlab.com",
+  "parentUrl": "https://rehanquantlab.com/",
+  "ecosystem": [
+    { "role": "Institutional", "url": "https://rehanquantlab.com/" },
+    { "role": "Studio", "url": "https://studio.rehanquantlab.com/" },
+    { "role": "Software", "url": "https://software.rehanquantlab.com/" },
+    { "role": "VibeGraph", "url": "https://vibegraph.rehanquantlab.com/" },
+    { "role": "Press", "url": "https://press.rehanquantlab.com/" }
+  ]
+}

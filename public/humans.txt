@@ -1,0 +1,8 @@
+/* TEAM */
+Institution: Rehan Quant Lab (RQL)
+Division: RQL Press
+Founder: Mohammad Rehan
+Location: Patna, Bihar, India
+Contact: support@rehanquantlab.com
+Site: https://press.rehanquantlab.com/
+Parent: https://rehanquantlab.com/

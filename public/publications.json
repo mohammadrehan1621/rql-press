@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-25",
+  "publisherId": "https://rehanquantlab.com/#organization",
+  "platformUrl": "https://press.rehanquantlab.com/",
+  "publications": [
+    {
+      "id": "the-fuse",
+      "title": "The Fuse",
+      "subtitle": "Its beginning is an identity, not a boundary.",
+      "author": "Mohammad Rehan",
+      "authorId": "https://rehanquantlab.com/#founder",
+      "type": "Book",
+      "editions": ["Online Reader", "PDF", "EPUB"],
+      "publisher": "Rehan Quant Lab",
+      "url": "https://press.rehanquantlab.com/",
+      "readerUrl": "https://press.rehanquantlab.com/read/the-fuse/0",
+      "coverImage": "https://press.rehanquantlab.com/the-fuse-cover.jpg",
+      "status": "published_on_platform"
+    }
+  ]
+}
