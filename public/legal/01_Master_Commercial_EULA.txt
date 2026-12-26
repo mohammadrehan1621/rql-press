@@ -1,0 +1,52 @@
+Rehan Quant Lab — Master Commercial End-User License Agreement (EULA)
+
+| STATUS: EFFECTIVE — Adopted 2026-12-26 (Derived from RQL-MLC-2.3.2; counsel/CA follow-up tracked in Legal Registry)
+
+1. Identity, Capacity & Scope
+This Agreement is between Mohammad Rehan, trading as Rehan Quant Lab ("RQL") (Sole Proprietorship; MSME UDYAM-BR-26-0258772; Unit 1, Sector D, St 10, New Azimabad Colony, Sampatchak, Patna, Bihar, 800006, India; support@rehanquantlab.com) and the individual or single legal entity lawfully acquiring a commercial software product ("Licensee"). It governs proprietary RQL commercial desktop software purchased through an Authorized Distributor, except where superseded by an executed bilateral agreement or an open-source license carve-out. Legally distinct businesses (including Ladies Zone — Exclusive Showroom) are strictly excluded.
+
+2. Document Hierarchy & Precedence
+If terms conflict, the following order governs (highest to lowest): (1) mandatory applicable statutory law (including India's DPDP Act 2023, Consumer Protection Act 2019 & E-Commerce Rules 2020, Contract Act 1872, EU/UK/Brazil consumer withdrawal laws, and applicable upstream open-source licenses); (2) an executed bilateral agreement (e.g., signed RQL Studio SoW or Enterprise License); (3) binding third-party Merchant-of-Record terms strictly for payment processing, indirect taxes, and statutory refund execution; (4) the applicable Product Schedule; (5) this Master Commercial EULA; (6) applicable Domain Schedules; and (7) Website Terms and published policies.
+
+3. Perpetual Commercial License Grant
+1. Subject to compliance and full payment via an Authorized Distributor (currently Gumroad, Inc. at rehanquantlab.gumroad.com), RQL grants Licensee a perpetual, non-exclusive, worldwide, non-transferable license (except as permitted under §12) to install and use the Software under the purchased tier:
+   - Single-User / Single-Workstation Tier (default): One (1) named individual or computing devices owned or directly controlled by Licensee for personal, professional, or internal business use.
+   - Team / Enterprise Fleet Tier (only where expressly invoiced): Up to the exact seat or workstation count stated on the purchase receipt or executed order form.
+2. Licensed, Not Sold. All title, copyright, trade secrets, and intellectual property remain exclusively with Mohammad Rehan / Rehan Quant Lab and its respective licensors.
+3. One-Time Purchase / No Kill-Switch. Unless expressly labeled otherwise on the receipt, commercial desktop software is sold as a one-time purchase with zero recurring subscription fees, zero mandatory annual renewals, zero mandatory online activation servers, and zero remote kill-switches.
+4. Non-Retroactivity. Existing lawful purchasers retain all entitlements acquired under their original purchase receipt (including earlier USD $39 purchases of prior ClientLedger or OrderCounter releases). Entitlements are never retroactively reduced.
+
+4. Execution Modes, Data Ownership & Technical Disclosures
+1. Offline vs. Hybrid/Connected: Offline products (S-P1) execute locally with zero telemetry, zero mandatory cloud accounts, and zero outbound content transmission. Hybrid or network-capable products (S-P2) disclose outbound endpoints and permissions in their Product Schedule.
+2. Licensee Data Ownership: Licensee retains 100% ownership of all input files, databases, reports, exports, and outputs created using the Software.
+3. Unencrypted Storage & Non-Compliance Guarantee: Where a Product Schedule discloses unencrypted local storage at rest (e.g., SQLite WAL), Licensee is responsible for OS disk encryption (e.g., BitLocker), access controls, and backups. Features such as masking, redaction, HMAC pseudonymisation, GST/invoice export, or contract assembly do not constitute legal, tax, financial, or regulatory compliance advice or guarantees.
+4. Unsigned Binaries & Checksums: Where a release is distributed unsigned, Windows SmartScreen or OS Gatekeeper may warn of an unrecognized publisher. Licensee should verify the published SHA-256 checksum before execution.
+
+5. Open-Source & Third-Party Carve-Out
+Bundled third-party open-source libraries, fonts, and icons listed in THIRD_PARTY_NOTICES.txt remain governed strictly by their respective upstream licenses. Independently published RQL open-source software (specifically VibeGraph™, AGPL-3.0-or-later) is strictly excluded from this proprietary EULA.
+
+6. Restrictions
+Except where expressly permitted by mandatory applicable law or an applicable upstream OSS license, Licensee shall not: (a) rent, lease, lend, resell, sublicense, or redistribute Software binaries or installers; (b) host or wrap a single-user desktop binary as a multi-tenant service or public mirror; (c) reverse engineer, decompile, disassemble, or extract proprietary source code (except for interoperability strictly permitted by law); (d) remove copyright notices, trademark attributions, THIRD_PARTY_NOTICES, or SHA-256 integrity tags; or (e) use the Software for unlawful activity or unauthorized security testing.
+
+7. Intellectual Property & Remedies
+Unauthorized copying, piracy, redistribution, or material breach entitles RQL to seek equitable/injunctive relief and actual, reasonable damages proven in accordance with applicable law (including Section 74 of the Indian Contract Act, 1872 and the Copyright Act, 1957).
+
+8. Refunds, Delivery, Updates & Support
+Digital delivery, statutory refund/withdrawal rights (EU 14-day, UK statutory remedies, Brazil 7-day, India Consumer Protection Act 2019), lifetime updates, and support boundaries are governed by RQL's Refund & Cancellation Policy, Digital Delivery Policy, and Support & Update Policy.
+
+9. Disclaimer of Warranties & Limitation of Liability
+1. Warranty Disclaimer: Except for express written commitments in a Product Schedule and mandatory non-waivable statutory consumer warranties, the Software is provided "AS IS" and "AS AVAILABLE", without warranty of uninterrupted, error-free, or defect-free operation, merchantability, fitness for a particular purpose, or non-infringement. Maintain independent backups before batch, sync, deletion, or transformation workflows.
+2. Exclusion of Consequential Damages: To the maximum extent permitted by law, RQL is not liable for indirect, incidental, special, punitive, or consequential damages, lost profits, revenue, goodwill, data loss caused by lack of backups, trading losses, or third-party outages.
+3. Aggregate Cap: Subject to §9(4), RQL's cumulative liability is capped at the total license fee actually paid by Licensee for that specific Software product per the purchase receipt.
+4. Mandatory Carve-Out: Nothing excludes or limits liability for death or personal injury caused by negligence, fraud, wilful misconduct, or any liability that cannot lawfully be excluded under mandatory applicable law.
+
+10. Termination & Survival
+Licensee may terminate by permanently uninstalling and deleting all copies. RQL may terminate only for material, uncured breach (30 days' written notice if curable; immediately for wilful piracy). Data ownership, OSS carve-out, IP/remedies, warranties, liability, governing law, and export controls survive termination.
+
+11. Governing Law, Jurisdiction & Dispute Resolution
+Governed by the laws of India (excluding conflict-of-laws rules). Subject to mandatory consumer-protection forum rights (preserving local statutory consumer courts or commissions), the competent courts of Patna, Bihar, India have exclusive jurisdiction. Parties are encouraged to contact support@rehanquantlab.com for 30-day good-faith resolution first. No mandatory arbitration clause is imposed on individual consumers.
+
+12. Assignment, Export Controls & Boilerplate
+1. Assignment: Licensee may not assign without RQL's written consent, except once in a merger or sale of substantially all assets for an Enterprise Fleet license if the transferee assumes obligations and the transferor ceases use. RQL may assign to a successor preserving existing entitlements.
+2. Cryptographic Export Controls (Self-Assessed): Standard cryptographic primitives (e.g., AES-256-GCM, SHA-256, Ed25519, HMAC) used for local integrity or privacy carry RQL's good-faith self-assessment under standard mass-market exemptions, not a formal legal opinion. Licensee remains responsible for complying with applicable import, export, and sanctions laws (U.S. EAR, EU 2021/821, India SCOMET).
+3. Force Majeure, Severability, Waiver & Entire Agreement: Neither party is liable for delay (other than payment) from force majeure. Unenforceable clauses are minimally modified or severed. Failure to enforce is not a waiver. This Agreement, the Product Schedule, and purchase receipt constitute the entire agreement for new purchases.

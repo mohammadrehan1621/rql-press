@@ -1,0 +1,17 @@
+Rehan Quant Lab — Website Terms & Conditions
+
+| STATUS: EFFECTIVE — Adopted 2026-12-26 (Derived from RQL-MLC-2.3.2; counsel/CA follow-up tracked in Legal Registry)
+
+1. Entity & Scope
+These Terms & Conditions govern public access to Rehan Quant Lab websites (rehanquantlab.com, studio.rehanquantlab.com, software.rehanquantlab.com, press.rehanquantlab.com, vibegraph.rehanquantlab.com, and future public RQL subdomains). All divisions operate under Mohammad Rehan, trading as Rehan Quant Lab (MSME UDYAM-BR-26-0258772, Patna, Bihar, India; support@rehanquantlab.com). No division is a separately incorporated legal entity. Excluded third-party businesses are not governed by these Terms.
+
+2. Acceptable Use
+You may browse public pages, inspect documentation, download free or open-source releases under their respective licenses, and submit legitimate inquiries via published forms. Availability-degrading scraping, credential attacks, denial-of-service activity, or unauthorized probing of private systems or databases is strictly prohibited.
+
+3. Non-Advisory, Zero-Custody & SEBI Algorithmic Trading Boundary
+1. RQL is not a SEBI-registered Investment Adviser (RIA), Research Analyst (RA), Stock Broker, Sub-Broker, Portfolio Manager (PMS), law firm, or chartered accountancy firm. Nothing on RQL websites is investment, financial, legal, tax, or compliance advice.
+2. Zero-Custody Architecture: RQL never solicits, receives, holds, or manages client funds or brokerage credentials.
+3. SEBI Retail Algo Framework (Effective 1 April 2026): Under SEBI's Safer participation of retail investors in Algorithmic trading circular (mandatory for stock brokers from 1 April 2026), public retail "black-box" trading algorithms require SEBI Research Analyst (RA) registration, formal research reports, exchange empanelment, unique Algo-IDs, static IP, and 2FA. RQL does not offer public retail black-box trading algorithms, execution services, or guaranteed-return signals.
+
+4. Research Maturity, IP & Liability
+Initiatives marked Research-Stage, Prototype, Internal, or Planned are distinguished from Published / Active releases. No unverified benchmarks, certifications, or guaranteed outcomes are claimed. Website content and trademarks (™) belong to Mohammad Rehan / Rehan Quant Lab; open-source releases remain under their respective OSS licenses. External links are governed by third-party terms. Public websites are provided "as is" without uptime guarantees. Governed by the laws of India, competent courts of Patna, Bihar, India, subject to mandatory statutory consumer rights.

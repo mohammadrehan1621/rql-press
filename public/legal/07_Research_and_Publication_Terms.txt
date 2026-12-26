@@ -1,0 +1,5 @@
+Rehan Quant Lab — Research, Quantitative & Publication Terms
+
+| STATUS: EFFECTIVE — Adopted 2026-12-26 (Derived from RQL-MLC-2.3.2; counsel/CA follow-up tracked in Legal Registry)
+
+Original books (including RQL Press titles such as The Fuse at press.rehanquantlab.com), essays, diagrams, and monographs are protected under India's Copyright Act, 1957 and international conventions. Where AI tooling assists drafting or formatting, substantive human direction, curation, and verification are maintained in alignment with Copyright Act 1957 §2(d)(vi); purely autonomous uncurated output is not claimed as original human research. Brief attributed excerpts are permitted for criticism, review, research, or citation. Full reproduction, resale, mirroring, or commercial training-corpus ingestion requires prior written permission. Quantitative analyses and studies are strictly informational — not SEBI-regulated research reports or investment recommendations.

@@ -1,0 +1,44 @@
+Rehan Quant Lab — Privacy Policy & Browser Storage / Cookie Notice
+
+| STATUS: EFFECTIVE — Adopted 2026-12-26 (Derived from RQL-MLC-2.3.2; counsel/CA follow-up tracked in Legal Registry)
+| Aligned with India's DPDP Act, 2023 & DPDP Rules, 2025 (G.S.R. 846(E) — Phase 1: 13 Nov 2025 · Phase 2: 13 Nov 2026 · Phase 3: 13 May 2027), surviving IT Act 2000 rules, and GDPR/UK GDPR transparency norms.
+
+1. Data Fiduciary / Controller & Grievance Officer
+- Entity: Rehan Quant Lab (Proprietor: Mohammad Rehan, MSME UDYAM-BR-26-0258772)
+- Address: Unit 1, Sector D, St 10, New Azimabad Colony, Sampatchak, Patna, Bihar, 800006, India
+- Grievance Officer & Privacy Desk: Mohammad Rehan · support@rehanquantlab.com
+
+2. Verified Runtime Tracking, Cookies & Browser Storage Disclosure
+RQL does not deploy advertising pixels, cross-site marketing trackers, session-replay tools, Google Analytics, Meta Pixel, or third-party font CDNs, and never sells or monetizes personal data.
+Live runtime inspection (2026-12-26) confirmed the following strictly operational edge services, security cookie, and local browser storage keys across RQL public sites:
+- Cloudflare Web Analytics (static.cloudflareinsights.com): Privacy-oriented edge performance/traffic telemetry beacon currently injected across all five public RQL domains. Does not track individuals across unrelated websites for advertising.
+- Cloudflare Security Cookie (cf_clearance): Essential bot-mitigation and edge-security cookie set on .rehanquantlab.com.
+- Cloudflare Turnstile: Anti-bot challenge loaded on protected form submission steps.
+- Cloudflare R2 Media Delivery (vibegraph.rehanquantlab.com): Streams background video assets from RQL-controlled object storage.
+- Local Browser Storage (non-marketing UX state, clearable in browser settings):
+  - sessionStorage — rql_last_hero_scene_v1 (rehanquantlab.com), rql_contact_draft_v3 (rehanquantlab.com/contact), rql_studio_contact_draft_v1 (studio.rehanquantlab.com/contact), vg_last_bg_video (vibegraph.rehanquantlab.com).
+  - localStorage — rql_software_type_comp_idx (software.rehanquantlab.com).
+
+3. Categories of Personal Data & Purposes
+- Contact Inquiries: Name, email, optional organization, selected topics/products, optional message, privacy notice version, and consent timestamp — processed solely to respond to voluntary inquiries.
+- Optional Email Subscriptions: Email and chosen categories — strictly double opt-in, never preselected, never bundled.
+- Privacy Requests: Email and request type (access, correct, delete, withdraw) — executed only after single-use email token verification and explicit confirmation.
+- Defensive Security Telemetry: Event type, route, severity, reason code, and keyed HMAC-SHA256 pseudonymous IP digest (no raw IP, email, or message body stored in telemetry).
+- Commercial Purchases: Processed externally by Gumroad, Inc. (Merchant of Record). RQL never accesses payment card or banking credentials.
+- Offline Desktop Software (S-P1): Zero telemetry; zero personal data transmitted to RQL.
+
+4. Third-Party Processors & Processing Locations
+1. Cloudflare, Inc. (Global edge / APAC primary database region): Web hosting, edge security, Web Analytics, Turnstile, serverless databases (isolated per RQL division), object storage for media assets, and email routing/sending.
+2. Google LLC (Gmail): Destination email service for routed inbound inquiries and internal notifications.
+3. Gumroad, Inc. (United States): Independent Merchant of Record for commercial digital purchases (548 Market St, San Francisco, CA 94104, USA).
+(Cross-border processing occurs outside India under processor terms. Formal DPA documentation verification remains tracked internally.)
+
+5. Retention & Deletion Reality
+- Contact Inquiries: Configured 365-day retention window, eligible for earlier erasure upon verified request unless subject to a legal hold. Operational Transparency: Automated scheduled deletion across production inquiry databases is not yet deployed; erasure and periodic retention reviews are handled manually upon verified request pending deployment of automated lifecycle scheduling.
+- Email Correspondence Copies: Handled separately via manual review upon verified erasure request.
+- Verification Tokens: 30-minute expiry.
+- Defensive Security Telemetry: 30-day default TTL (clamped 1–90 days); DPDP Rules 2025 Rule 8(3) 1-year log retention requirements (commencing 13 May 2027) remain under legal review.
+- Suppression / Consent Audit Hashes: Minimal SHA-256 email hashes retained to honor opt-outs and preserve consent records.
+
+6. Your Rights, Minors & Security Disclosure
+You may request access, correction, erasure, consent withdrawal, nomination (where applicable), or grievance redressal via /privacy (where available) or support@rehanquantlab.com. Formal statutory grievances follow applicable legal timelines; general inquiries carry no guaranteed SLA. RQL does not knowingly collect data from minors under 18. Report security vulnerabilities privately to support@rehanquantlab.com (/.well-known/security.txt); unrestricted testing or DoS is not authorized.
