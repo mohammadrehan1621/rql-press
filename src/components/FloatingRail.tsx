@@ -22,17 +22,17 @@ export function FloatingRail() {
           : 'border-[#1B1917]/15 bg-[#FCF9F2]/40 hover:border-[#1B1917]/30'
       }`}
     >
-      <Link to="/" title="Cover / Home" className={itemClass(pathname === '/')}>
-        <Home className="h-5 w-5" />
+      <Link to="/" title="Cover / Home" aria-label="Cover / Home" className={itemClass(pathname === '/')}>
+        <Home className="h-5 w-5" aria-hidden="true" />
       </Link>
-      <Link to="/library" title="Library" className={itemClass(pathname === '/library')}>
-        <Library className="h-5 w-5" />
+      <Link to="/library" title="Library" aria-label="Library" className={itemClass(pathname === '/library')}>
+        <Library className="h-5 w-5" aria-hidden="true" />
       </Link>
-      <Link to="/history" title="Reading History" className={itemClass(pathname === '/history')}>
-        <History className="h-5 w-5" />
+      <Link to="/history" title="Reading History" aria-label="Reading History" className={itemClass(pathname === '/history')}>
+        <History className="h-5 w-5" aria-hidden="true" />
       </Link>
-      <Link to="/read/the-fuse/0" title="Read The Fuse" className={itemClass(pathname.startsWith('/read'))}>
-        <BookOpen className="h-5 w-5" />
+      <Link to="/read/the-fuse/0" title="Read The Fuse" aria-label="Read The Fuse" className={itemClass(pathname.startsWith('/read'))}>
+        <BookOpen className="h-5 w-5" aria-hidden="true" />
       </Link>
     </aside>
   )

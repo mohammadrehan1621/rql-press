@@ -5,7 +5,14 @@ import { getReadingHistory } from '../utils/history'
 export function Home() {
   const lastRead = getReadingHistory().find((h) => h.slug === 'the-fuse')
   return (
-    <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#0E0D0C] px-6 pt-20 pb-12 text-[#F7F3EA]">
+    <main id="main-content" className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#0E0D0C] px-6 pt-20 pb-12 text-[#F7F3EA]">
+      <a
+        href="#primary-actions"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded focus:bg-[#D4AF6A] focus:px-4 focus:py-2 focus:text-xs focus:font-semibold focus:text-[#141210]"
+      >
+        Skip to main content
+      </a>
+      <h1 className="sr-only">RQL Press — The Fuse (Flagship Edition)</h1>
       <img
         src="/the-fuse-cover.jpg"
         alt=""
@@ -30,13 +37,13 @@ export function Home() {
         />
       </Link>
 
-      <div className="relative z-10 mt-8 flex flex-wrap items-center justify-center gap-3">
+      <div id="primary-actions" className="relative z-10 mt-8 flex flex-wrap items-center justify-center gap-3">
         {lastRead ? (
           <Link
             to={`/read/the-fuse/${lastRead.chapterNumber}`}
             className="inline-flex items-center gap-2 bg-[#D4AF6A] px-6 py-3 text-xs font-semibold tracking-wider text-[#141210] uppercase transition-all hover:bg-[#F7F3EA]"
           >
-            <BookOpen className="h-4 w-4" />
+            <BookOpen className="h-4 w-4" aria-hidden="true" />
             Continue Reading ({lastRead.chapterNumber === 0 ? 'Founding' : `Ch. ${lastRead.chapterNumber}`})
           </Link>
         ) : (
@@ -44,7 +51,7 @@ export function Home() {
             to="/read/the-fuse/0"
             className="inline-flex items-center gap-2 bg-[#D4AF6A] px-6 py-3 text-xs font-semibold tracking-wider text-[#141210] uppercase transition-all hover:bg-[#F7F3EA]"
           >
-            <BookOpen className="h-4 w-4" />
+            <BookOpen className="h-4 w-4" aria-hidden="true" />
             Start Reading
           </Link>
         )}
@@ -52,9 +59,9 @@ export function Home() {
           to="/library"
           className="inline-flex items-center gap-2 border border-white/25 px-5 py-3 text-xs font-semibold tracking-wider text-[#F7F3EA] uppercase transition-colors hover:border-white"
         >
-          Chapter List <ArrowRight className="h-4 w-4" />
+          Chapter List <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>
-    </div>
+    </main>
   )
 }
